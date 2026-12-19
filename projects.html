@@ -40,6 +40,36 @@
           </div>
         </article>
 
+
+        <!-- OPEN RAN / AI-RAN -->
+        <article class="glass card project project-featured" id="open-ran" aria-labelledby="oran-title">
+          <h2 id="oran-title">AI-Driven Multi-Operator RAN Sharing in Open RAN (AIMS &amp; MOSAIC)</h2>
+          <div class="project-meta"><strong>RPI &amp; UC Riverside &middot; IEEE MILCOM 2026 &middot; ACM Workshop on Open and AI RAN 2026</strong></div>
+          <div class="project-body">
+            <div class="project-copy">
+              <p>When several operators share one gNB (3GPP MOCN), their downlink traffic competes for the same scheduler and pool of radio resources. This work regulates that sharing from above the MAC layer: each flow's <strong>Core-to-RAN Shaping Rate (CRSR)</strong> is chosen to meet flow-level delay targets with the least injected traffic, without changing the gNB's internal scheduler.</p>
+              <p>We formulate rate selection as a constrained optimization over per-flow shaping rates and compare a <strong>decentralized controller (DML)</strong>, where each core decides for its own flows, with a <strong>centralized controller (CML)</strong> at the RAN Intelligent Controller that decides jointly across all flows.</p>
+              <ul>
+                <li>Learned gNB-side delay predictors (gradient boosting with an expectile loss) combined with an analytical queueing model of core-side delay to estimate end-to-end delay for each candidate rate.</li>
+                <li>Rate selection that minimizes total shaping rate subject to per-flow delay constraints, falling back to the smallest predicted violation when no candidate is feasible.</li>
+                <li>Centralized control reduced packet-delay violations by <strong>27.2%</strong> relative to decentralized control in simulation, while using a slightly lower average rate.</li>
+                <li>Ongoing work compares hierarchical slice-level control (HML) with centralized per-flow control (CML) over the same shared gNB.</li>
+              </ul>
+              <div class="project-links">
+                <a href="publications.html#aims">AIMS paper</a>
+                <a href="publications.html#mosaic">MOSAIC paper</a>
+              </div>
+            </div>
+            <figure class="project-photo">
+              <a href="assets/oran_hml_vs_cml.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size hierarchical versus centralized ML control figure">
+                <img src="assets/oran_hml_vs_cml.jpeg" alt="Comparison of hierarchical slice-level control with 4 slice rates and centralized 16-flow control, both over two cores and a shared gNB serving 16 UEs" width="1600" height="900" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Hierarchical slice-level (HML) vs. centralized 16-flow (CML) control of core-to-RAN shaping over a shared gNB.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+
         <!-- RPI AND IBM: MULTIMODAL INFERENCE -->
         <article class="glass card project project-featured" id="multimodal-inference" aria-labelledby="ibm-title">
           <h2 id="ibm-title">Fast Inference for Large Multimodal Models</h2>
@@ -77,6 +107,7 @@
             </aside>
           </div>
         </article>
+
 
         <!-- HPC FAILURE PROGNOSIS -->
         <div class="glass card project">
@@ -118,44 +149,23 @@
         </div>
 
 
-        <!-- OPEN RAN -->
-        <div class="glass card project">
-          <h2>Machine Learning for Open RAN</h2>
-
-          <div class="project-meta">
-            <strong>RPI & UCR</strong>
-          </div>
-
-          <p>
-            Contributed to machine-learning and optimization-based frameworks for
-            multi-operator spectrum sharing and radio resource allocation in
-            Open RAN, improving coordination and resource utilization across
-            network operators.
-          </p>
-
-          <p>
-            Resulted in accepted papers at
-            <strong>ACM MobiCom 2026</strong> and
-            <strong>IEEE MILCOM 2026</strong>.
-          </p>
-        </div>
-
-
         <!-- MPQUIC -->
         <div class="glass card project">
-          <h2>MPQUIC Research</h2>
+          <h2>Multipath QUIC Transport &amp; Congestion Control</h2>
 
           <div class="project-meta">
             <strong>RPI</strong>
           </div>
 
           <p>
-            Implemented and profiled the MPQUIC transport-layer protocol,
-            tuned congestion-control and multipath scheduling mechanisms,
-            and improved open-source code to obtain better observability
-            into protocol behavior and performance.
+            Implemented and profiled MPQUIC for concurrent transmission over
+            heterogeneous network paths, tuned congestion-control and
+            multipath scheduling mechanisms, and instrumented open-source
+            code for better observability into packet-flow behavior and
+            transport performance under changing network conditions.
           </p>
         </div>
+
 
       </div>
     </div>
