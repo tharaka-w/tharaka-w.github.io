@@ -34,3 +34,4 @@
   .projects-page .project-poster { padding: 14px; }
   .projects-page .poster-document { height: 360px; }
 }
+.projects-page .project > p + p { margin-top: 12px; }

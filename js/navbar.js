@@ -3,6 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!nav) return;
 
   const links = [
+    ["index.html", "Home"],
     ["about.html", "About"],
     ["experience.html", "Experience"],
     ["publications.html", "Publications"],

@@ -28,7 +28,7 @@
               <p>Ventilation can reduce indoor particulate matter, but it also affects a building's energy use. This work develops ventilation and control strategies that maintain indoor air-quality limits while minimizing the energy required.</p>
               <p>Presented at the Modeling, Estimation and Control Conference (MECC), this paper is part of my research on energy-efficient control of building systems, including indoor air quality and thermal dynamics.</p>
               <div class="project-links">
-                <a href="publications.html">Related publications</a>
+                <a href="publications.html#mecc">Publication details</a>
               </div>
             </div>
             <figure class="project-photo">
@@ -56,8 +56,8 @@
                 <li>Ongoing work compares hierarchical slice-level control (HML) with centralized per-flow control (CML) over the same shared gNB.</li>
               </ul>
               <div class="project-links">
-                <a href="publications.html#aims">AIMS paper</a>
-                <a href="publications.html#mosaic">MOSAIC paper</a>
+                <a href="https://doi.org/10.1109/MILCOM67113.2026.11820211" target="_blank" rel="noopener noreferrer">AIMS paper (IEEE MILCOM)</a>
+                <a href="https://doi.org/10.1145/3842655.3844895" target="_blank" rel="noopener noreferrer">MOSAIC paper (ACM)</a>
               </div>
             </div>
             <figure class="project-photo">
@@ -110,42 +110,79 @@
 
 
         <!-- HPC FAILURE PROGNOSIS -->
-        <div class="glass card project">
-          <h2>HPC Failure Prognosis</h2>
-
-          <div class="project-meta">
-            <strong>RPI & ORNL</strong>
+        <article class="glass card project project-featured" id="hpc" aria-labelledby="hpc-title">
+          <h2 id="hpc-title">HPC Failure Prognosis &amp; Failure-Aware Operations</h2>
+          <div class="project-meta"><strong>RPI &amp; ORNL</strong></div>
+          <div class="project-body">
+            <div class="project-copy">
+              <p>Large supercomputers produce a constant stream of node telemetry, scheduler logs and system events. This work turns that data into early warnings and practical decisions about jobs and nodes.</p>
+              <p><strong>From telemetry to decisions.</strong> A multi-agent analytics framework in which coordinated agents retrieve and analyze system data and turn it into failure-aware recommendations for job and node operations, evaluated on two leadership-class supercomputers.</p>
+              <p><strong>Causal failure prognosis.</strong> Data-driven early prediction of failures using causal discovery (PCMCI+) and temporal event modeling (Hawkes processes) to identify failure precursors, combined with machine-learning risk models built for highly imbalanced operating data.</p>
+              <p><strong>Manuscripts under review / in preparation.</strong></p>
+            </div>
+            <figure class="project-photo">
+              <a href="assets/hpc_multiagent.svg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size multi-agent HPC analytics diagram">
+                <img src="assets/hpc_multiagent.svg" alt="Diagram: node telemetry, scheduler logs, system events and operator questions flow into coordinated analytics agents, which produce job-level actions, node-level actions and operator reports" width="1200" height="600" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>High-level illustration of the telemetry-to-decisions workflow.</figcaption>
+            </figure>
           </div>
-
-          <p>
-            Developing data-driven methods for early prediction of failures in
-            large-scale HPC systems using telemetry, scheduler, and system-state
-            data. The work applies causal discovery and temporal event modeling,
-            including PCMCI+ and Hawkes processes, to identify failure precursors
-            and enable proactive system reliability management.
-          </p>
-        </div>
+        </article>
 
 
         <!-- BUILDING ENERGY / IAQ -->
-        <div class="glass card project">
-          <h2>Building Energy, Thermal Modeling &amp; IAQ Control</h2>
-
-          <div class="project-meta">
-            <strong>RPI & PNNL</strong>
+        <article class="glass card project project-featured" id="building-modeling" aria-labelledby="building-title">
+          <h2 id="building-title">Building Energy, Thermal Modeling &amp; IAQ Control</h2>
+          <div class="project-meta"><strong>RPI, PNNL &amp; University of Oregon &middot; Energy and Buildings 2026</strong></div>
+          <div class="project-body">
+            <div class="project-copy">
+              <p><strong>Window passive ventilation modeling.</strong> Opening a window changes how heat moves between zones and to the outdoors, which breaks reduced-order models with fixed coupling. The Locally Interactive Bilinear Flow (LiBF) model represents these heat-exchange pathways as explicit functions of window opening, giving a compact bilinear model suited to identification and control.</p>
+              <p>My contributions were in methodology, software, validation and formal analysis: a two-step identification procedure that estimates zone capacitances and conductances with non-negative least squares and then learns monotone conductance&ndash;opening relationships, so the model predicts unseen window configurations without re-identification. On a DOE EnergyPlus office model, LiBF tracks zone temperatures with RMSE below 1.5&nbsp;&deg;C across U.S. climate regions and seasons.</p>
+              <p><strong>IAQ and energy control.</strong> Designed controllers for temperature and PM2.5 regulation and analyzed energy&ndash;IAQ tradeoffs, developing optimal control methods for non-convex multivariable building systems with improvements over conventional model predictive control.</p>
+              <div class="project-links">
+                <a href="https://doi.org/10.1016/j.enbuild.2026.117631" target="_blank" rel="noopener noreferrer">Energy and Buildings paper</a>
+                <a href="https://doi.org/10.2139/ssrn.6307725" target="_blank" rel="noopener noreferrer">Preprint (SSRN)</a>
+              </div>
+            </div>
+            <figure class="project-photo">
+              <a href="assets/libf_model.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size LiBF three-zone model diagram">
+                <img src="assets/libf_model.png" alt="Three-zone building model: zone temperatures T1 to T3 linked by conductances K12, K23 and outdoor links K1, K2, K3 to ambient, each depending on window and door opening factors theta" width="1362" height="860" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>LiBF model of a three-zone building: inter-zone and zone-to-outdoor conductances (K) depend on window and door openings (&theta;).</figcaption>
+            </figure>
           </div>
+        </article>
 
-          <p>
-            Designed controllers for temperature and PM2.5 regulation and
-            analyzed energy–IAQ tradeoffs. Developed optimal control methods for
-            non-convex multivariable building systems under formally defined
-            policy constraints, with theoretical and simulation results showing
-            improvements over traditional model predictive control approaches.
-          </p>
 
+        <!-- PASSIVE-OPENING-AWARE THERMAL MODELING -->
+        <div class="glass card project">
+          <h2>Passive-Opening-Aware Thermal Modeling &amp; State Estimation</h2>
+          <div class="project-meta"><strong>RPI</strong></div>
           <p>
-            <strong>Submitted to IFAC 2026.</strong>
+            Physics-based multi-zone thermal-network models that represent
+            windows, doors, inter-zone heat transfer, outdoor-air exchange and
+            latent wall temperatures. Joint state&ndash;parameter estimation and
+            Kalman-filter-based prediction recover thermal capacitances,
+            conductances and unmeasured wall states from EnergyPlus simulation data.
           </p>
+          <p><strong>Manuscript submitted to Applied Energy.</strong></p>
+        </div>
+
+
+        <!-- PARKINSONIAN TREMOR -->
+        <div class="glass card project">
+          <h2>Explainable Machine Learning for Parkinsonian Tremor Detection</h2>
+          <div class="project-meta"><strong>Artificial Intelligence in Health 2026</strong></div>
+          <p>
+            An explainable machine-learning framework for identifying
+            Parkinson's disease from multi-revolution spiral drawings, combining
+            trajectory-based spatial features with frequency-domain tremor
+            signatures to stay interpretable under limited data.
+          </p>
+          <div class="project-links">
+            <a href="https://doi.org/10.36922/AIH026060012" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://arxiv.org/abs/2607.20930" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
         </div>
 
 
