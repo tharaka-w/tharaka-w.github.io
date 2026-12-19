@@ -237,7 +237,7 @@ h1 {
 .section-sub {
   color: var(--muted);
   margin-bottom: 24px;
-  max-width: 900px;
+  max-width: none;
 }
 
 .grid-3 {
