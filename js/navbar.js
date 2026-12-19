@@ -10,6 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ["projects.html", "Projects"],
     ["skills.html", "Skills & Leadership"],
     ["contact.html", "Contact"],
+    ["assets/Tharaka_Wijethunge_CV.pdf", "CV"],
   ];
 
   const currentPage = window.location.pathname.split("/").pop() || "index.html";

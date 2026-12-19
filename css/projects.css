@@ -8,7 +8,8 @@
 .projects-page .project-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
 .projects-page .project-photo { min-width: 0; margin: 0; }
 .projects-page .project-photo a, .projects-page .poster-preview { display: block; }
-.projects-page .project-photo img, .projects-page .poster-preview img { display: block; width: 100%; height: auto; border: 1px solid var(--card-border); border-radius: 14px; }
+.projects-page .project-photo img, .projects-page .poster-preview img { display: block; width: 100%; height: auto; border: 1px solid var(--card-border); border-radius: 14px; background: #f4f7fb; }
+.projects-page .project-photo a { background: #f4f7fb; border-radius: 14px; }
 .projects-page figcaption { margin-top: 10px; color: var(--muted); font-size: .875rem; line-height: 1.6; }
 .projects-page .project-links { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 20px; font-size: .9375rem; }
 .projects-page .project-links a { color: #b9e6ff; text-decoration: underline; text-underline-offset: 4px; }
